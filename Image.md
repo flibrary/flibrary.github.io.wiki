@@ -7,9 +7,22 @@ Markdown 图片语法格式如下：
 * 接着一个普通括号，里面放上图片的网址  
 ### 具体步骤
 #### 第一步
-打开网站[SM.MS](https://SM.MS)   
+打开网站[SM.MS](https://SM.MS)     
 #### 第二步
-将图片拖入框中上传
+将图片拖入框 
+
+<img src="https://i.loli.net/2021/06/17/5nOfA9TuRqFcDv2.png" width="50%">
+
 #### 第三步
+点击上传(upload)
+
+<img src="https://i.loli.net/2021/06/17/ekwoOxaZz35CR2t.png" width="50%">
+
+#### 第四步
+点击下栏中的**Markdown**
+
+<img src="https://i.loli.net/2021/06/17/9Xty2AJK8psZTzL.png" width="70%">
+
+#### 第五步
 将字符复制到你的**description**中
      
