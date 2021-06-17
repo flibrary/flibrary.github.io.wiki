@@ -6,7 +6,8 @@
 <img src="https://i.loli.net/2021/06/17/iO2YbLxdqCnwBRU.png" width="70%">  
 
 #### 注意事项
-
+Markdown里不允许数字符号和字符间没有空格，为了兼容性，请始终在数字符号和标题名称之间放置一个空格。 
+![Cannot1.png](https://i.loli.net/2021/06/17/1PpwZT4GWelIKLS.png)
 ### 段落
 #### 实例
 ### 换行符
