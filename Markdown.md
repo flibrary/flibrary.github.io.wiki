@@ -12,6 +12,7 @@
 #### 实例
 #### 实例
 ### 更多内容
-你可以前往Markdown官网查看跟多内容。     
+你可以前往Markdown官网查看跟多内容。   
+    
 [基本语法](https://www.markdownguide.org/basic-syntax)  
 [扩展语法](https://www.markdownguide.org/extended-syntax)  
