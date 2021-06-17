@@ -7,6 +7,6 @@ ps: 井号后面要添加一个空格，然后再填写内容
 显示效果如下图:
 ![md2.gif]( https://www.runoob.com/wp-content/uploads/2019/03/md2.gif)
 #### 更多内容
-你可以前往Markdown官网查看跟多内容。 
-[基本语法](https://www.markdownguide.org/basic-syntax)
-[扩展语法](https://www.markdownguide.org/extended-syntax)
+你可以前往Markdown官网查看跟多内容。   
+[基本语法](https://www.markdownguide.org/basic-syntax)  
+[扩展语法](https://www.markdownguide.org/extended-syntax)  
