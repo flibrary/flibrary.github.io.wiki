@@ -7,4 +7,5 @@ Markdown 图片语法格式如下：
 * 接着一个普通括号，里面放上图片的网址
 ### 具体步骤
 #### 第一步
-打开网站[SM.MS](https://SM.MS)
+打开网站[SM.MS](https://SM.MS)  
+打开网站<a href="http://www.baidu.com"  target="_blank">SM.MS</a>
