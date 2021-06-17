@@ -13,5 +13,5 @@
 #### 关于图片
 我们推荐使用以下方法:  
 [图片教程](https://github.com/flibrary/flibrary.github.io/wiki/Image) 
-  
-#### 注意事项
+#### 具体写法
+请移步至 [Markdown教程](https://github.com/flibrary/flibrary.github.io/wiki/Markdown) 
