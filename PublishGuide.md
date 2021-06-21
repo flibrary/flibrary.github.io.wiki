@@ -10,9 +10,8 @@
 ```
 效果如下:
 ![Test.png](https://i.loli.net/2021/06/17/wsN4U5HIjmRgSBl.png)
-#### 关于图片
+### 关于图片
 我们推荐使用以下方法:  
-### 具体步骤
 #### 第一步
 打开网站[SM.MS](https://SM.MS)     
 #### 第二步
@@ -37,6 +36,6 @@
 将字符复制到你的**description**中  
   
 <img src="https://i.loli.net/2021/06/17/ZG5ougyTXqFn68d.png" width="90%">
-[图片教程](https://github.com/flibrary/flibrary.github.io/wiki/Image) 
-#### 具体写法
+  
+#### 其他语法
 请移步至 [Markdown教程](https://github.com/flibrary/flibrary.github.io/wiki/Markdown) 
